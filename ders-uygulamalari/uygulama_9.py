@@ -1,0 +1,10 @@
+kitaplar = ["Fizik", "Kimya", "Biyoloji", "Tarih", "Coğrafya"]
+print("İlk kitap:", kitaplar[0])
+print("Son kitap:", kitaplar[-1])
+kitaplar.append("Edebiyat")
+print("Kitap sayısı:", len(kitaplar))
+yedek = kitaplar.copy()
+yedek.remove("Tarih")
+print("Raf:", kitaplar)
+sirali = sorted(kitaplar)
+print("Sıralı:", sirali)
